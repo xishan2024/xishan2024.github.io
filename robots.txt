@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://xishan2024.github.io/sitemap.xml
